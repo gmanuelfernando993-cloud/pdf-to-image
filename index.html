@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PDF → Imágenes (Demo)</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>PDF → Imágenes</h1>
+    <p>Sube un PDF, convierte cada página a imagen y descárgalas. Diseñado para móvil.</p>
+
+    <input id="fileInput" type="file" accept="application/pdf" />
+    <div id="status"></div>
+    <div id="pages"></div>
+
+    <div class="controls">
+      <button id="downloadAll" disabled>Descargar todas (ZIP)</button>
+      <button id="printAll" disabled>Imprimir (usar opciones del teléfono)</button>
+    </div>
+
+    <hr />
+    <h3>Notas rápidas</h3>
+    <ul>
+      <li>Para crear APK: sigue README.md (PWA Builder o Android Studio WebView).</li>
+      <li>Impresión Bluetooth directa requiere una app nativa para enviar comandos ESC/POS a impresoras térmicas Zebra/SAT.</li>
+    </ul>
+  </div>
+
+  <!-- PDF.js desde CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
